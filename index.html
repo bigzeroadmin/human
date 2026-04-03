@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Star Quest - Task Complete</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-container": "#1f632c",
+              "on-surface": "#02324c",
+              "on-secondary-fixed": "#463600",
+              "surface-dim": "#addaff",
+              "inverse-on-surface": "#7ca1c0",
+              "primary-fixed-dim": "#42b9ed",
+              "error": "#b31b25",
+              "surface": "#f1f7ff",
+              "on-primary-fixed": "#002636",
+              "surface-container-highest": "#bfe1ff",
+              "tertiary-fixed-dim": "#a6eea7",
+              "inverse-surface": "#00101c",
+              "secondary-fixed": "#fdd34d",
+              "on-background": "#02324c",
+              "surface-bright": "#f1f7ff",
+              "on-tertiary": "#cfffcc",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-high": "#cae6ff",
+              "tertiary": "#246830",
+              "on-primary": "#e6f5ff",
+              "surface-container-low": "#e6f2ff",
+              "on-primary-container": "#003d54",
+              "surface-tint": "#006384",
+              "primary-container": "#54c7fc",
+              "on-surface-variant": "#3a5f7b",
+              "on-primary-fixed-variant": "#004760",
+              "error-container": "#fb5151",
+              "on-secondary-fixed-variant": "#675200",
+              "tertiary-container": "#b4fdb4",
+              "on-tertiary-fixed": "#03501b",
+              "on-error-container": "#570008",
+              "secondary": "#705900",
+              "outline": "#567b98",
+              "tertiary-dim": "#165c25",
+              "on-tertiary-fixed-variant": "#2a6e35",
+              "tertiary-fixed": "#b4fdb4",
+              "secondary-container": "#fdd34d",
+              "primary-dim": "#005673",
+              "secondary-fixed-dim": "#eec540",
+              "inverse-primary": "#54c7fc",
+              "surface-container": "#d5ebff",
+              "primary": "#006384",
+              "background": "#f1f7ff",
+              "on-secondary": "#fff2d4",
+              "on-secondary-container": "#5c4900",
+              "on-error": "#ffefee",
+              "outline-variant": "#8cb1d1",
+              "secondary-dim": "#624d00",
+              "primary-fixed": "#54c7fc",
+              "surface-variant": "#bfe1ff",
+              "error-dim": "#9f0519"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bubbly-text {
+            text-shadow: 2px 2px 0px #ffffff, 4px 4px 0px rgba(0,0,0,0.05);
+        }
+        .star-path {
+            background-image: radial-gradient(circle at center, #fdd34d 0%, transparent 70%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface overflow-x-hidden min-h-screen">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center w-full bg-opacity-80 backdrop-blur-lg sticky top-0 z-50 bg-[#f1f7ff] dark:bg-slate-900 w-full top-0 px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-container">
+<img class="w-full h-full object-cover" data-alt="Child's cosmic explorer avatar with a friendly face and a space helmet" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASck5E4idZCigKYFnPMBS7FnmypUcPEXL6Qxp7jMPF_5MOKY_elyRHpAAQqygcsNIyDQ1Zn38bs-NupAdR2SMyg91xbqP2xjmCY24GL8aAM7PkNzQSryDAXrdQY_Id6InJmS6lYaKtD363YSZy_IwUdICTrVbBXzEzrFcZuGCcur6YBnng37ZIm66gWGScUfb7ZIRy9tyVFAlGoB8XYRfPJ5MDSIKX6WYU80EOAZRO6bN5Aqyo0b3Lk92Yq9mEWOWzNoKTP13EoW0b"/>
+</div>
+<h1 class="text-2xl font-black text-[#006384] dark:text-sky-300 font-['Plus_Jakarta_Sans'] font-bold tracking-tight">Star Quest</h1>
+</div>
+<div class="flex items-center gap-2 bg-surface-container-high rounded-full px-4 py-2 hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-[#006384] dark:text-sky-400" data-icon="grade" style="font-variation-settings: 'FILL' 1;">grade</span>
+<span class="font-bold text-[#006384] dark:text-sky-400">1,250</span>
+</div>
+</header>
+<main class="relative px-6 pt-8 pb-32 max-w-lg mx-auto">
+<!-- Success Content -->
+<div class="flex flex-col items-center">
+<!-- Floating Star Particles Effect -->
+<div class="absolute inset-0 pointer-events-none overflow-hidden h-full">
+<div class="absolute top-1/4 left-1/4 star-path w-2 h-2 rounded-full opacity-40 blur-sm"></div>
+<div class="absolute top-1/2 right-1/4 star-path w-3 h-3 rounded-full opacity-60 blur-sm"></div>
+<div class="absolute top-1/3 right-1/3 star-path w-2 h-2 rounded-full opacity-30 blur-sm"></div>
+</div>
+<!-- Celebration Text -->
+<div class="text-center mb-8 relative">
+<div class="absolute -top-6 -left-8 -rotate-12 bg-secondary-container text-on-secondary-container px-4 py-1 rounded-full font-black text-xl bubbly-text transform transition-transform hover:scale-110">
+                    YAY!
+                </div>
+<div class="absolute -top-4 -right-12 rotate-12 bg-tertiary-container text-on-tertiary-container px-4 py-1 rounded-full font-black text-xl bubbly-text transform transition-transform hover:scale-110">
+                    WELL DONE!
+                </div>
+<h2 class="text-display-md text-5xl font-black tracking-tighter text-on-surface mb-2">Awesome!</h2>
+<p class="text-title-medium text-on-surface-variant font-semibold">You completed your morning quest!</p>
+</div>
+<!-- Main Interactive Card -->
+<div class="w-full bg-surface-container-lowest rounded-xl shadow-[0px_12px_32px_rgba(2,50,76,0.06)] p-8 relative flex flex-col items-center">
+<!-- Large Checkmark Orb -->
+<div class="w-32 h-32 bg-tertiary-container rounded-full flex items-center justify-center mb-6 shadow-inner border-4 border-white">
+<span class="material-symbols-outlined text-6xl text-on-tertiary-container font-black" data-icon="check" style="font-variation-settings: 'FILL' 0; font-weight: 800;">check</span>
+</div>
+<div class="text-center mb-6">
+<span class="text-tertiary font-bold text-sm tracking-widest uppercase mb-1 block">Task Complete</span>
+<h3 class="text-3xl font-extrabold text-on-surface">Brush Teeth</h3>
+</div>
+<!-- Star Reward Orb -->
+<div class="flex items-center gap-4 bg-secondary-container/30 rounded-full pl-2 pr-6 py-2 border border-secondary-container/50">
+<div class="bg-secondary-container w-12 h-12 rounded-full flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-on-secondary-container" data-icon="grade" style="font-variation-settings: 'FILL' 1;">grade</span>
+</div>
+<div>
+<span class="block text-xs font-bold text-secondary tracking-wide uppercase">Reward</span>
+<span class="text-xl font-black text-on-secondary-container">+50 Stars</span>
+</div>
+</div>
+</div>
+<!-- Mascot Illustration -->
+<div class="mt-12 relative flex justify-center w-full">
+<div class="absolute -z-10 bg-primary-container/20 w-64 h-64 rounded-full blur-3xl"></div>
+<div class="relative w-48 h-48 bg-white/40 rounded-full flex items-center justify-center backdrop-blur-md">
+<img class="w-40 h-40 object-contain drop-shadow-xl transform translate-y-[-10px]" data-alt="A cute round robot character with wide expressive digital eyes, small antenna, and a friendly hovering pose against a soft pastel nebula background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTTUwKnCiMN2Z2-YZaIqn2okw2p9jb22beT_K3JpmrGRmTGYJruUwHotI81y0kxju35fMomv5vp4F8XEiKDriSx4EgqkHyzV1PKm-wSNpqv1KmyVHgOr7-TlBzMCZO_U7NkvCTGdqPQrIX6Bah-zOItklWlsuPHHq8ZaHiPbiVzHQIX3DQIpX-VPF-u0I7-jrk2WPBZZtS1sRZjQbCs4nAJgP3HeWOvkVzJJ6MtoeU4dnJzH3_-EpWFWEvTL6FTTRBx23Ai4gXjwdJ"/>
+<!-- Onomatopoeia -->
+<div class="absolute -right-4 top-0 bg-white px-4 py-2 rounded-full shadow-lg border border-primary-fixed-dim rotate-6">
+<p class="font-black text-primary text-lg leading-tight">CHIRP!</p>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="w-full grid grid-cols-1 gap-4 mt-12">
+<button class="bg-primary text-on-primary font-bold py-5 rounded-xl text-xl shadow-[0px_8px_0px_#004760] active:shadow-none active:translate-y-[4px] transition-all flex items-center justify-center gap-2">
+                    Back to Quests
+                    <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<button class="bg-surface-container-high text-on-surface font-bold py-4 rounded-xl text-lg hover:bg-surface-container-highest transition-colors">
+                    View My Wishes
+                </button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center bg-white/70 dark:bg-slate-900/70 fixed bottom-0 w-full rounded-t-[3rem] px-8 pb-6 pt-4 shadow-[0px_-12px_32px_rgba(2,50,76,0.06)] backdrop-blur-xl">
+<a class="flex flex-col items-center justify-center text-[#006384] dark:text-sky-200 opacity-60 hover:scale-105 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-bold">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#fdd34d] text-[#705900] rounded-[2rem] px-6 py-2 scale-110 shadow-lg" href="#">
+<span class="material-symbols-outlined" data-icon="checklist" style="font-variation-settings: 'FILL' 1;">checklist</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-bold">Tasks</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#006384] dark:text-sky-200 opacity-60 hover:scale-105 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="magic_button">magic_button</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-bold">Wishes</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#006384] dark:text-sky-200 opacity-60 hover:scale-105 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-bold">Profile</span>
+</a>
+</nav>
+</body></html>
